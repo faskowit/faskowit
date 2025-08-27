@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+You've reached the github of josh, a virtual space where I stash code for neuroscience research & papers & projects. 
+
+- 🔭 I’m currently working on understanding how the brain changes in space and time, primarily using fMRI data!
+- 🌱 I’m currently learning how to better use github! 
+- 💬 Ask me about how to use networks to understand the brain!
+
 <!--
 **faskowit/faskowit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
