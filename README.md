@@ -6,7 +6,7 @@ You've reached the github of josh, a virtual space where I stash code for neuros
 - 💬 Ask me about how to use networks to understand the brain!
 - 🖥️ Here I've shared some (hopefully useful) scripts to do complete neuroimaging tasks
   - Some of these tools I wrote years (❗) ago -- please make sure they still work properly and give valid outputs for your purposes.
-- ✍️ I'm fond of MATLAB and bash scripting
+- ✍️ I'm fond of MATLAB and bash scripting and modular design patterns; also the brain connectivity toolbox 🕸️
 
 <!--
 **faskowit/faskowit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
